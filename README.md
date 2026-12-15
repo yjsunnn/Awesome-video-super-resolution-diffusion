@@ -37,19 +37,19 @@ This repository focuses on collecting resources related to **Video Super-Resolut
 |---------------------------------------------------------------------------------------|-------------------------------------------------------|---------------------------------------------------------|-------------------------------|
 | **OSDEnhancer**: Taming Real-World Space-Time Video Super-Resolution with One-Step Diffusion | [Arxiv2026(Jan)](https://arxiv.org/abs/2601.20308) | [Demo](https://www.youtube.com/watch?v=Qp93HvXNAi4&feature=youtu.be)      | T2V(CogVideoX1.5-5B)-based, one-step |
 | **LSGQuant**: Layer-Sensitivity Guided Quantization for One-Step Diffusion Real-World Video Super-Resolution | [ICML2026(Feb)](https://arxiv.org/abs/2602.03182) | [Github](https://github.com/zhengchen1999/LSGQuant)      | T2V(Wan2.1-1.3B)-based, quantization for one-step VSR|
-| **Tiled Prompts**: Overcoming Prompt Underspecification in Image and Video Super-Resolution | [Arxiv2026(Feb)](https://arxiv.org/abs/2602.03342) |      | I2V(I2VGen-XL)-based, Use Qwen3-VL-8B-Instruct for stronger prompt|
+| **Tiled Prompts**: Overcoming Prompt Underspecification in Image and Video Super-Resolution | [ECCV2026(Feb)](https://arxiv.org/abs/2602.03342) |      | I2V(I2VGen-XL)-based, Use Qwen3-VL-8B-Instruct for stronger prompt|
 | **D^2-VR**: Degradation-Robust and Distilled Video Restoration with Synergistic Optimization Strategy | [Arxiv2026(Feb)](https://arxiv.org/abs/2602.08395) |    | T2I(SD x4 Upscaler)-based|
 |Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution | [ICLR2026(Feb)](https://arxiv.org/abs/2603.00458) |    | T2I(SD2.1)-based, one-step|
 | **SparkVSR**: Interactive Video Super-Resolution via Sparse Keyframe Propagation | [ECCV2026(Mar)](https://arxiv.org/abs/2603.16864) | [Github](https://github.com/taco-group/SparkVSR)   | I2V(CogVideoX1.5-5B-I2V)-based, one-step|
 | **DUO-VSR**: Dual-Stream Distillation for One-Step Video Super-Resolution | [CVPR2026(Mar)](https://arxiv.org/abs/2603.22271) | [Github](https://github.com/cszy98/DUO-VSR)   | T2V(Wan2.1-1.3B)-based, one-step|
 | **InstaVSR**: Taming Diffusion for Efficient and Temporally Consistent Video Super-Resolution | [Arxiv2026(Mar)](https://arxiv.org/abs/2603.26134) |    | T2I(SD2.1)-based, one-step|
 | NTIRE2026 Challenge on Short-form UGC Video Restoration in the Wild with Generative Models: Datasets, Methods and Results | [NTIRE2026(Apr)](https://arxiv.org/abs/2604.10551) |    | UGC video, mainly T2V-based and one-step|
-| **DiffST**: Spatiotemporal-Aware Diffusion for Real-World Space-Time Video Super-Resolution | [Arxiv(May)](https://arxiv.org/abs/2605.13182) | [Github](https://github.com/zhengchen1999/DiffST)   | T2V(Wan2.1-1.3B)-based, one-step|
-| **DTG-Restore**: Training-Free Diffusion Refinement for Generative Video Super-Resolution | [Arxiv(Jun)](https://arxiv.org/abs/2605.30431) |    | T2V(Wan)-based, training-free|
-| **LiteVSR**: Lightweight Adaptation of Frozen Diffusion Transformers for Video Super-Resolution | [Arxiv(Jun)](https://arxiv.org/abs/2606.09250) |    | T2V(Wan2.2-TI2V-5B)-based|
-| **SwiftVR**: Real-Time One-Step Generative Video Restoration | [Arxiv(Jun)](https://arxiv.org/pdf/2606.09516) |  [Github](https://github.com/H-oliday/SwiftVR)  | T2V(Wan2.2-TI2V-5B)-based, one-step|
-| **RGFVR**: Reference-Guided Face Video Restoration with Flow Matching | [Arxiv(Jun)](https://arxiv.org/abs/2606.16401) |    | T2V(Wan2.1-1.3B)-based, face restoration|
-| **SATB-VR**: Training Few-Step Video Restoration Diffusion Model using SNR-Aware Trajectory Blending | [Arxiv(Jun)](https://arxiv.org/abs/2606.28677) | [Github](https://github.com/chenxx89/SATB-VR)   | T2V(CogVideoX1.5-5B)-based|
+| **DiffST**: Spatiotemporal-Aware Diffusion for Real-World Space-Time Video Super-Resolution | [Arxiv2026(May)](https://arxiv.org/abs/2605.13182) | [Github](https://github.com/zhengchen1999/DiffST)   | T2V(Wan2.1-1.3B)-based, one-step|
+| **DTG-Restore**: Training-Free Diffusion Refinement for Generative Video Super-Resolution | [CVPR2026(Jun)](https://arxiv.org/abs/2605.30431) |    | T2V(Wan)-based, training-free|
+| **LiteVSR**: Lightweight Adaptation of Frozen Diffusion Transformers for Video Super-Resolution | [ICML2026(Jun)](https://arxiv.org/abs/2606.09250) |    | T2V(Wan2.2-TI2V-5B)-based|
+| **SwiftVR**: Real-Time One-Step Generative Video Restoration | [Arxiv2026(Jun)](https://arxiv.org/pdf/2606.09516) |  [Github](https://github.com/H-oliday/SwiftVR)  | T2V(Wan2.2-TI2V-5B)-based, one-step|
+| **RGFVR**: Reference-Guided Face Video Restoration with Flow Matching | [Arxiv2026(Jun)](https://arxiv.org/abs/2606.16401) |    | T2V(Wan2.1-1.3B)-based, face restoration|
+| **SATB-VR**: Training Few-Step Video Restoration Diffusion Model using SNR-Aware Trajectory Blending | [Arxiv2026(Jun)](https://arxiv.org/abs/2606.28677) | [Github](https://github.com/chenxx89/SATB-VR)   | T2V(CogVideoX1.5-5B)-based|
 | **DTI**: Dynamic Trajectory Initialization for Generative Face Video Super-Resolution | [ECCV2026(Jun)](https://arxiv.org/abs/2606.29198) | [Github](https://github.com/MediaX-SJTU/DTI)   | T2V(Wan2.1-1.3B)-based, face restoration|
 | **AVSR-Diff**: Scale-Agnostic Diffusion Priors for Temporally Consistent Arbitrary-Scale Video Super-Resolution | [ECCV2026(Jul)](https://arxiv.org/abs/2607.00987) | [Github](https://kaist-viclab.github.io/AVSR-Diff/)   | T2I(SD x4 Upscaler)-based |
 | **FADRA**: Frequency-Aware Diffusion with Residual Adaptation for Video Face Restoration | [Arxiv2026(Jul)](https://arxiv.org/abs/2607.06389) |    | T2V(Wan2.1-1.3B)-based, face restoration |
@@ -65,10 +65,10 @@ This repository focuses on collecting resources related to **Video Super-Resolut
 | Streaming-Aware Diffusion for Real-Time Video Super-Resolution via Cross-Step Attention | [Arxiv2026(Oct)](https://arxiv.org/abs/2610.11746) |    | T2I-based, streaming |
 | **FlashVSR+**: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching | [Arxiv2026(Oct)](https://arxiv.org/abs/2610.17552) | [Github](https://github.com/OpenImagingLab/FlashVSR_Plus) | FlashVSR-based, one-step streaming, reward-guided distillation |
 | **SCOPE-VSR**: A Broad-Coverage Training Dataset for Video Super-Resolution | [Arxiv2026(Oct)](https://arxiv.org/abs/2610.24604) | [Github](https://github.com/gyliao2768/SCOPE-VSR) | Proposed dataset contains 27,351 high-quality video; proposed method is T2V(Wan2.1-1.3B)-based.|
-| Harnessing Image Diffusion Prior for Photo-Realistic Video Restoration | [Arxiv2026(Nov)](https://arxiv.org/pdf/2611.22874) | [Project](https://super-generative-prior.github.io/papers/hypi2vr) | T2I(HYPIR-Flux-dev)-based, one-step.|
+| Harnessing Image Diffusion Prior for Photo-Realistic Video Restoration | [NIPS2026(Nov)](https://arxiv.org/pdf/2611.22874) | [Project](https://super-generative-prior.github.io/papers/hypi2vr) | T2I(HYPIR-Flux-dev)-based, one-step.|
 | FlexVSR: Continuous-Scale Super-Resolution for Streaming Video Generation | [Arxiv2026(Nov)](https://arxiv.org/abs/2611.26178v1) |  | T2V(Wan2.1-1.3B)-based |
-| **SMORE**: Scene Modeling Regularization for Zero-Shot Video Restoration | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.06916) |  | T2I(FLUX.2 [dev])-based, zero-shot, scene modeling, FLUX.2 [klein] 4B-based prior injection |
-| **StreamST**: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.14373) |  | TI2V(Wan2.2-5B)-based, one-step streaming, space-time VSR |
+| **SMORE**: Scene Modeling Regularization for Zero-Shot Video Restoration | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.06916) |  | T2I(FLUX.2 [dev])-based |
+| **StreamST**: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.14373) |  | TI2V(Wan2.2-5B)-based, one-step streaming |
 
 
 <a id="2025-papers"></a>
@@ -83,17 +83,17 @@ This repository focuses on collecting resources related to **Video Super-Resolut
 | **LiftVSR**: Lifting Image Diffusion to Video Super-Resolution via Hybrid Temporal Modeling with Only 4×RTX4090s | [Arxiv2025(Jun)](https://arxiv.org/abs/2506.08529) |   [GitHub](https://github.com/kopperx/LiftVSR)   | T2I(PixArt-α)-based |
 | **DLoRAL**: One-Step Diffusion for Detail-Rich and Temporally Consistent Video Super-Resolution | [NIPS2025(Jun)](https://arxiv.org/abs/2506.15591) |   [GitHub](https://github.com/yjsunnn/DLoRAL)   | T2I(SD2.1)-based, one-step |
 | **SeedVR2**: One-Step Video Restoration via Diffusion Adversarial Post-Training | [ICLR2026(Jun)](https://arxiv.org/abs/2506.05301) | [GitHub](https://github.com/ByteDance-Seed/SeedVR)      | Based on [SeedVR](https://arxiv.org/abs/2501.01320), one-step |
-| **SimpleGVR**: A Simple Baseline for Latent-Cascaded Video Super-Resolution | [Arxiv2025(Jun)](https://arxiv.org/abs/2506.19838) |     | T2V-intialized, train on 16 NVIDIA H800-80G GPUs |
+| **SimpleGVR**: A Simple Baseline for Latent-Cascaded Video Super-Resolution | [	ICLR2026(Jun)](https://arxiv.org/abs/2506.19838) |     | T2V-intialized, train on 16 NVIDIA H800-80G GPUs |
 | **DAM-VSR**: Disentanglement of Appearance and Motion for Video Super-Resolution | [SIGGRAPH2025(Jul)](https://arxiv.org/abs/2507.01012) | [GitHub](https://github.com/kongzhecn/DAM-VSR)      | I2V(Stable Video Diffusion)-based |
 | **TurboVSR**: Fantastic Video Upscalers and Where to Find Them | [ICCV2025(Jul)](https://arxiv.org/abs/2506.23618) |      | I2V(LTX-Video)-based |
 | **RealisVSR**: Detail-enhanced Diffusion for Real-World 4K Video Super-Resolution | [Arxiv2025(Jul)](https://arxiv.org/abs/2507.19138) |  [Github](https://zws98.github.io/RealisVSR-project/)    | T2V(Wan2.1-1.3B)-based |
-| Semantic and Temporal Integration in Latent Diffusion Space for High-Fidelity Video Super-Resolution | [Arxiv2025(Aug)](https://arxiv.org/abs/2508.00471) |      | T2I(SD2.1)-based |
+| Semantic and Temporal Integration in Latent Diffusion Space for High-Fidelity Video Super-Resolution | [ICME2025(Aug)](https://arxiv.org/abs/2508.00471) |      | T2I(SD2.1)-based |
 | **Vivid-VR**: Distilling Concepts from Text-to-Video Diffusion Transformer for Photorealistic Video Restoration | [ICLR2026(Aug)](https://arxiv.org/abs/2508.14483) | [Github](https://github.com/csbhr/Vivid-VR)     | T2V(CogVideoX1.5-5B)-based |
 | **OS-DiffVSR**: Towards One-step Latent Diffusion Model for High-detailed Real-world Video Super-Resolution | [Arxiv2025(Sep)](https://arxiv.org/abs/2509.16507) |     | T2I(SD2.1)-based, one-step |
 | Towards Redundancy Reduction in Diffusion Models for Efficient Video Super-Resolution | [Arxiv2025(Sep)](https://arxiv.org/abs/2509.23980) |  [Github](https://github.com/jp-guo/OASIS)   | T2V(Wan2.1-1.3B)-based, one-step |
 | Asymmetric VAE for One-Step Video Super-Resolution Acceleration | [Arxiv2025(Sep)](https://arxiv.org/abs/2509.24142) |   [Github](https://github.com/JianzeLi-114/FastVSR)  | T2V(CogVideoX1.5-5B)-based, one-step |
 | **PatchVSR**: Breaking Video Diffusion Resolution Limits with Patch-wise Video Super-Resolution | [CVPR2025(Sep)](https://arxiv.org/abs/2509.26025) | [Project](https://shiandu.github.io/PatchVSR-website/)    | T2V-based |
-| **L∀TINO**: Latent Video Consistency Inverse Solver for High Definition Video Restoration | [Arxiv2025(Oct)](https://arxiv.org/abs/2510.01339) |    |     |
+| **L∀TINO**: Latent Video Consistency Inverse Solver for High Definition Video Restoration | [ICLR2026(Oct)](https://arxiv.org/abs/2510.01339) |    |     |
 | **InfVSR**: Breaking Length Limits of Generic Video Super-Resolution | [ICML2026(Oct)](https://arxiv.org/abs/2510.00948) |  [Github](https://github.com/Kai-Liu001/InfVSR)   | T2V(Wan2.1-1.3B)-based, one-step |
 | **UniMMVSR**: A Unified Multi-Modal Framework for Cascaded Video Super-Resolution | [Arxiv2025(Oct)](https://arxiv.org/abs/2510.08143) |  [GitHub](https://github.com/ShianDu/UniMMVSR)   | T2V-based, hybrid-modal conditions |
 | **MoA-VR**: A Mixture-of-Agents System Towards All-in-One Video Restoration | [JSTSP2025(Oct)](https://arxiv.org/abs/2510.08508) |  [GitHub](https://github.com/MediaX-SJTU/MoA-VR)   | Agent-based video restoration |
@@ -101,7 +101,7 @@ This repository focuses on collecting resources related to **Video Super-Resolut
 | Rethinking Diffusion Model-Based Video Super-Resolution: Leveraging Dense Guidance from Aligned Features | [CVPR2026(Nov)](https://arxiv.org/abs/2511.16928) | [Github](https://github.com/tszssong/DGAF-VSR)    | T2I(SD x4 Upscaler)-based   |
 | **STCDiT**: Spatio-Temporally Consistent Diffusion Transformer for High-Quality Video Super-Resolution | [CVPR2026(Nov)](https://arxiv.org/abs/2511.18786) |  [GitHub](https://github.com/JyChen9811/STCDiT)   | T2V(Wan2.1 T2V-1.3B and Wan 2.1 I2V-14B)-based   |
 | **CreativeVR**: Diffusion-Prior-Guided Approach for Structure and Motion Restoration in Generative and Real Videos | [Arxiv2025(Dec)](https://arxiv.org/abs/2512.12060) |  [Project](https://daveishan.github.io/creativevr-webpage/)   | T2V(Wan2.1-1.3B)-based   |
-| **Stream-DiffVSR**: Low-Latency Streamable Video Super-Resolution via Auto-Regressive Diffusion | [Arxi2025(Dec)](https://arxiv.org/abs/2512.23709) | [GitHub](https://github.com/jamichss/Stream-DiffVSR)      | T2I(SD x4 Upscaler)-based |
+| **Stream-DiffVSR**: Low-Latency Streamable Video Super-Resolution via Auto-Regressive Diffusion | [ECCV2026(Dec)](https://arxiv.org/abs/2512.23709) | [GitHub](https://github.com/jamichss/Stream-DiffVSR)      | T2I(SD x4 Upscaler)-based |
 
 
 
