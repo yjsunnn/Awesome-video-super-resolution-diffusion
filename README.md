@@ -67,6 +67,8 @@ This repository focuses on collecting resources related to **Video Super-Resolut
 | **SCOPE-VSR**: A Broad-Coverage Training Dataset for Video Super-Resolution | [Arxiv2026(Oct)](https://arxiv.org/abs/2610.24604) | [Github](https://github.com/gyliao2768/SCOPE-VSR) | Proposed dataset contains 27,351 high-quality video; proposed method is T2V(Wan2.1-1.3B)-based.|
 | Harnessing Image Diffusion Prior for Photo-Realistic Video Restoration | [Arxiv2026(Nov)](https://arxiv.org/pdf/2611.22874) | [Project](https://super-generative-prior.github.io/papers/hypi2vr) | T2I(HYPIR-Flux-dev)-based, one-step.|
 | FlexVSR: Continuous-Scale Super-Resolution for Streaming Video Generation | [Arxiv2026(Nov)](https://arxiv.org/abs/2611.26178v1) |  | T2V(Wan2.1-1.3B)-based |
+| **SMORE**: Scene Modeling Regularization for Zero-Shot Video Restoration | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.06916) |  | T2I(FLUX.2 [dev])-based, zero-shot, scene modeling, FLUX.2 [klein] 4B-based prior injection |
+| **StreamST**: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.14373) |  | TI2V(Wan2.2-5B)-based, one-step streaming, space-time VSR |
 
 
 <a id="2025-papers"></a>
