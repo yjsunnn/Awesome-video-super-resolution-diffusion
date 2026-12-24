@@ -69,13 +69,13 @@ This repository focuses on collecting resources related to **Video Super-Resolut
 | FlexVSR: Continuous-Scale Super-Resolution for Streaming Video Generation | [Arxiv2026(Nov)](https://arxiv.org/abs/2611.26178v1) |  | T2V(Wan2.1-1.3B)-based |
 | **SMORE**: Scene Modeling Regularization for Zero-Shot Video Restoration | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.06916) |  | T2I(FLUX.2 [dev])-based |
 | **StreamST**: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.14373) |  | TI2V(Wan2.2-5B)-based, one-step streaming |
-
+| **VOVR**: Effective Vision-Only Video Restoration | [Arxiv2026(Dec)](https://arxiv.org/abs/2612.37737) | [Github](https://github.com/PolyU-VCLab/VOVR) | Train from scratch, vision-only, one-step|
 
 <a id="2025-papers"></a>
 ### 2025
 | Title                                                                                 | Published                                             | Code                                                    | Keywords                      |
 |---------------------------------------------------------------------------------------|-------------------------------------------------------|---------------------------------------------------------|-------------------------------|
-| **SeedVR**: Seeding Infinity in Diffusion Transformer Towards Generic Video Restoration | [CVPR2025(Jan)](https://arxiv.org/abs/2501.01320) | [GitHub](https://github.com/ByteDance-Seed/SeedVR)      | Train the full model on 256 NVIDIA H100-80G GPUs |
+| **SeedVR**: Seeding Infinity in Diffusion Transformer Towards Generic Video Restoration | [CVPR2025(Jan)](https://arxiv.org/abs/2501.01320) | [GitHub](https://github.com/ByteDance-Seed/SeedVR)      | Start from Stable Diffusion3, and train the full model on 256 NVIDIA H100-80G GPUs |
 | **DiffVSR**: Enhancing Real-World Video Super-Resolution with Diffusion Models for Advanced Visual Quality and Temporal Consistency | [ICCV2025(Jan)](https://arxiv.org/abs/2501.10110v2) | [GitHub](https://github.com/xh9998/DiffVSR)      | T2I(SD x4 Upscaler)-based |
 | **STAR**: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolution | [ICCV2025(Feb)](https://arxiv.org/abs/2501.02976) | [GitHub](https://github.com/NJU-PCALab/STAR)      | T2V(CogVideoX-5B)-based |
 | **UltraVSR**: Achieving Ultra-Realistic Video Super-Resolution with Efficient One-Step Diffusion Space | [ACMMM2025(May)](https://arxiv.org/abs/2505.19958) | [GitHub](https://github.com/yongliuy/UltraVSR)     | T2I(SD)-based, one-step |
